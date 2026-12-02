@@ -2,4 +2,4 @@
 
 A repo used to hold the Konflux build config for Marin3r.
 
-# marin3r version: v0.13.5,  RHOAM 1.46
+# marin3r version: v0.13.5, RHOAM 1.46
