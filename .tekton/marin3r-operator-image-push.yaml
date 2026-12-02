@@ -26,9 +26,10 @@ spec:
     value: quay.io/redhat-user-workloads/api-management-tenant/marin3r-operator-image:{{revision}}
   - name: dockerfile
     value: Containerfile.marin3r-operator
+  # Temporary: disable gomod prefetch until Cachi2 supports Go 1.26 (marin3r v0.13.5).
+  # Build relies on vendored modules under marin3r/vendor/. Re-enable when supported.
   - name: prefetch-input
-    value:
-      - {"type": "gomod", "path": "marin3r/"}
+    value: ""
   pipelineSpec:
     description: |
       This pipeline is ideal for building container images from a Containerfile while maintaining trust after pipeline customization.
